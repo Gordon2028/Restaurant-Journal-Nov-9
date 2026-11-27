@@ -77,6 +77,7 @@ export function Login() {
 
   return (
     <main className="mx-auto flex min-h-full max-w-md flex-col justify-center px-6">
+      <img src="/favicon.svg" alt="" width={64} height={64} className="mb-4 h-16 w-16" />
       <h1 className="text-6xl font-bold tracking-tight text-tomato">Plate</h1>
       <p className="mt-4 text-xl leading-snug">Remember every great meal, and tell your friends exactly where to go.</p>
       <form onSubmit={submit} className="mt-10 space-y-4">
