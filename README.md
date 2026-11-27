@@ -4,6 +4,8 @@ A mobile-first, installable web app (PWA) that helps foodies remember the restau
 
 **Status: connected to Supabase.** It works offline first (everything saves to the device), and syncs to your Supabase project when you're signed in. Without Supabase keys it runs fully on the device. Backend details: [docs/backend.md](docs/backend.md).
 
+<img src="public/og-image.png" alt="Plate. A white dinner plate with a salmon and avocado salad next to the text: Remember every great meal, and tell your friends exactly where to go." width="100%" />
+
 ## Screenshots
 
 Captured on a phone-sized screen (390×844). They show the app's built-in sample data (25 made-up New York visits with generated placeholder photos), not real people or meals.
